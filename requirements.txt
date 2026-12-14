@@ -1,7 +1,3 @@
 pyTelegramBotAPI
-beautifulsoup4
-PyMuPDF
 flask
-gunicorn
-curl_cffi
-Pillow
+psycopg[binary]
